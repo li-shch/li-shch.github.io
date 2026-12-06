@@ -95,7 +95,7 @@ section { margin-top: calc(var(--line) * 2.5); }
 
 /* intro */
 /* the handwritten name; the negative margins trim the blank border inside the SVG so the ink lines up with the text below */
-.name {
+.signature {
   --w: 18rem;
   display: block;
   width: var(--w);
@@ -155,7 +155,7 @@ section { margin-top: calc(var(--line) * 2.5); }
 @media (min-width: 47.5rem) {
   main { padding-top: calc(var(--line) * 3); padding-bottom: calc(var(--line) * 4); }
   h1 { font-size: 3.5rem; line-height: 4rem; }
-  .name { --w: 26rem; }
+  .signature { --w: 26rem; }
   h2 { font-size: 1.875rem; }
   section { margin-top: calc(var(--line) * 3); }
   .genome { margin-bottom: calc(var(--line) * 2); }
