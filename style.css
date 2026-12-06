@@ -107,7 +107,7 @@ section { margin-top: calc(var(--line) * 2.5); }
   font-size: 1.25rem;
   margin-bottom: var(--line);
 }
-.role + p { margin-top: 0; }
+#interests { margin-top: calc(var(--line) * 1.5); }   /* sits under the name, beside the portrait */
 
 /* entries: a date in the side track, the content in the text track */
 .entry + .entry { margin-top: var(--line); }
