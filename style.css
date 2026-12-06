@@ -170,13 +170,15 @@ section { margin-top: calc(var(--line) * 2.5); }
   .intro { display: contents; }
   .intro > .text { grid-column: 1; grid-row: 2; }
   .intro > .photo { grid-column: 2; grid-row: 2; align-self: start; width: 12.5rem; }
-  /* publications on the left; contact, education and research stacked on the right */
-  #publications { grid-column: 1; grid-row: 3 / span 3; }
+  /* publications and research on the left; contact and education on the right */
+  #publications { grid-column: 1; grid-row: 3 / span 2; }
+  #research { grid-column: 1; grid-row: 5; }
   #contact { grid-column: 2; grid-row: 3; }
   #education { grid-column: 2; grid-row: 4; }
-  #research { grid-column: 2; grid-row: 5; }
   .intro p { max-width: 30rem; }
   #publications .track { grid-template-columns: minmax(0, 1fr) 6rem; column-gap: 2rem; }
-  #education .track, #research .track { display: block; }
-  #education .when, #research .when { text-align: left; font-size: 1.0625rem; }
+  #research .track { grid-template-columns: minmax(0, 1fr) 11.5rem; column-gap: 2rem; }
+  #research .when { white-space: nowrap; }
+  #education .track { display: block; }
+  #education .when { text-align: left; font-size: 1.0625rem; }
 }
